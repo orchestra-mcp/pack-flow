@@ -1,0 +1,33 @@
+{
+    "name": "orchestra-mcp/pack-flow",
+    "description": "FLOW methodology skills — Discovery & Outcome cycles, Decision Spine, gates, experiments, and team rituals",
+    "version": "0.1.0",
+    "type": "pack",
+    "license": "MIT",
+    "stacks": ["*"],
+    "contents": {
+        "skills": [
+            "flow",
+            "flow-init",
+            "flow-intake",
+            "flow-brief",
+            "flow-spec",
+            "flow-contract",
+            "flow-experiment",
+            "flow-expert",
+            "flow-review",
+            "flow-gate",
+            "flow-kill",
+            "flow-archive",
+            "flow-coach",
+            "flow-config",
+            "flow-health",
+            "flow-status",
+            "flow-tempo",
+            "flow-wip"
+        ],
+        "agents": [],
+        "hooks": ["flow-telemetry"]
+    },
+    "tags": ["flow", "methodology", "discovery", "outcome", "gates", "rituals", "wip", "tempo"]
+}
